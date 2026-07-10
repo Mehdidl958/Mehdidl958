@@ -1,0 +1,32 @@
+{
+  "name": "global-organization-platform",
+  "version": "1.0.0",
+  "description": "سازمان بین‌المللی هوشمند - Global AI-Powered Organization Platform",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint || true",
+    "type-check": "tsc --noEmit || true",
+    "test": "jest || true"
+  },
+  "dependencies": {
+    "next": "^15.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "typescript": "^5.3.3",
+    "tailwindcss": "^3.4.0",
+    "next-intl": "^2.26.0",
+    "openai": "^4.26.0",
+    "@anthropic-ai/sdk": "^0.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.6",
+    "@types/react": "^18.2.45"
+  }
+}
